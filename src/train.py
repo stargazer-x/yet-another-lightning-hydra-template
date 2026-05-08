@@ -11,7 +11,9 @@ from pytorch_lightning import (
     seed_everything,
 )
 from pytorch_lightning.loggers import LightningLoggerBase
-
+import torch
+from omegaconf import DictConfig, ListConfig
+torch.serialization.add_safe_globals([DictConfig, ListConfig])
 from src import utils
 
 # --------------------------------------------------------------------------- #
