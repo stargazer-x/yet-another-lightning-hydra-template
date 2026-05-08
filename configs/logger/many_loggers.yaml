@@ -2,6 +2,7 @@
 
 defaults:
   # - comet.yaml
+  - aim.yaml
   - csv.yaml
   # - mlflow.yaml
   # - neptune.yaml

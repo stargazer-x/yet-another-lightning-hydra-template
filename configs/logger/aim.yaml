@@ -1,0 +1,10 @@
+# https://aimhub.io/
+
+aim:
+  _target_: aim.pytorch_lightning.AimLogger
+  repo: "${paths.output_dir}/aim/"
+  experiment: "${task_name}"
+  run_name: "${name}"
+  system_tracking_interval: 10
+  log_system_params: True
+  capture_terminal_logs: True
